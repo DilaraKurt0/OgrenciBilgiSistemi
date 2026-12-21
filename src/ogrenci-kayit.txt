@@ -1,0 +1,3 @@
+﻿Öğrenci numarası, ad ve soyad alınır.
+Bilgiler öğrenci listesine eklenir.
+Kayıt sonucu gösterilir.
